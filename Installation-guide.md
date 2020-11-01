@@ -25,3 +25,12 @@ Select `File > Swift Packages > Add Package Dependency`. Enter https://github.co
 In the next page, specify the version resolving rule as "Up to Next Major" with "4.0.0" as its earliest version.
 
 After Xcode checking out the source and resolving the version, you can choose the "ReactionButton" library and add it to your app target.
+
+# Next
+After installation, you could import ReactionButton to your project by adding this:
+
+```Swift
+import ReactionButton
+```
+
+to the files in which you want to use ReactionButton.
